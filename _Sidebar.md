@@ -3,9 +3,7 @@
 [[Browsing]]
 [[Uploads]]
 [[Editing]]
-
-Schemas
-
+Schemas:
 [[Mod]]
 [[InstalledMod]]
 [[QueuedModDownload]]
