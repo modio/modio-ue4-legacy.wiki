@@ -1,9 +1,11 @@
-[[User authentication]]
-[[Downloads]]
-[[Browsing]]
-[[Uploads]]
-[[Editing]]
-Schemas:
-[[Mod]]
-[[InstalledMod]]
-[[QueuedModDownload]]
+# Contents
+
+* [[User authentication]]
+* [[Downloads]]
+* [[Browsing]]
+* [[Uploads]]
+* [[Editing]]
+* Schemas
+  * [[Mod]]
+  * [[InstalledMod]]
+  * [[QueuedModDownload]]
