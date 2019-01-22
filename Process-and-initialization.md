@@ -4,7 +4,7 @@ Initializes mod.io SDK on your project to access API functionality. This will se
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| Is live environment | `bool` | Server [[Environment]]. |
+| Is live environment | `bool` | If set to `true`, it will point to the live environment [mod.io](https://mod.io/) if not, it point to the test environment on [test.mod.io](https://test.mod.io/). |
 | Game id             | `int32` | Your game unique identifier. |
 | Api key             | FString | Your game unique API key, grab this from the [mod.io](https://mod.io/apikey) website. |
 | Root directory      | Fstring | Optional parameter: You can set the root path where the `.modio` directory will reside relatively to your game folder. The `./modio` directory contains the installed mods as well as all the files the mod.io handles behind the scene. The root path will be the working directory if not explicitly defined. |
