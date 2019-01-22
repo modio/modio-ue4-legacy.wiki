@@ -16,26 +16,31 @@ Request a security_code be sent to the email address of the user you wish to aut
 
 ### Parameters
 
-**FString email**: A valid and secure email address your user has access to.
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| email | `FString` | A valid and secure email address your user has access to. |
 
+### OnModioEmailRequest callback
+
+Callback triggered once ModioEmailRequest finishes.
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response_code | `int32` | mod.io response status. |
 ## ModioEmailExchange
 
 API endpoint: [Authentincation](https://docs.mod.io/#authentication)
 
 ### Parameters
 
-FString security_code: Unique 5-digit code sent to the email address supplied in the previous request.
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| security_code | `FString` | Unique 5-digit code sent to the email address supplied in the previous request.. |
 
-# Callbacks
-
-## OnModioEmailRequest
-
-Callback triggered once ModioEmailRequest finishes.
-
-### Returned parameters
-
-## OnModioEmailExchange
+### OnModioEmailRequest callback
 
 Callback triggered once ModioEmailExchange finishes.
 
-### Returned parameters
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response_code | `int32` | mod.io response status. |
