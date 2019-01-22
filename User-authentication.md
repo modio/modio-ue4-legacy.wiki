@@ -29,6 +29,9 @@ Callback triggered once ModioEmailRequest finishes.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | response_code | `int32` | mod.io response status. |
+
+[[https://github.com/Turupawn/modioUE4Plugin/blob/master/docs/img/on_email_request.png|alt=on_email_request]]
+
 ## ModioEmailExchange
 
 API endpoint: [Authentincation](https://docs.mod.io/#authentication)
@@ -48,3 +51,5 @@ Callback triggered once ModioEmailExchange finishes.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | response_code | `int32` | mod.io response status. |
+
+[[https://github.com/Turupawn/modioUE4Plugin/blob/master/docs/img/on_email_exchange.png|alt=on_email_exchange]]
