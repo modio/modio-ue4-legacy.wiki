@@ -20,6 +20,8 @@ Request a security_code be sent to the email address of the user you wish to aut
 | ---- | ---- | ----------- |
 | email | `FString` | A valid and secure email address your user has access to. |
 
+[[https://github.com/Turupawn/modioUE4Plugin/blob/master/docs/img/email_request.png|alt=email_request]]
+
 ### OnModioEmailRequest callback
 
 Callback triggered once ModioEmailRequest finishes.
@@ -36,6 +38,8 @@ API endpoint: [Authentincation](https://docs.mod.io/#authentication)
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | security_code | `FString` | Unique 5-digit code sent to the email address supplied in the previous request.. |
+
+[[https://github.com/Turupawn/modioUE4Plugin/blob/master/docs/img/email_exchange.png|alt=email_exchange]]
 
 ### OnModioEmailRequest callback
 
