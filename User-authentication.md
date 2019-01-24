@@ -53,3 +53,15 @@ Callback triggered once ModioEmailExchange finishes.
 | response_code | `int32` | mod.io response status. |
 
 [[https://github.com/Turupawn/modioUE4Plugin/blob/master/docs/img/on_email_exchange.png|alt=on_email_exchange]]
+
+## ModioIsLoggedIn
+
+Returns true if the user is logged in, otherwise returns false.
+
+[[https://github.com/Turupawn/modioUE4Plugin/blob/master/docs/img/is_logged_in.png|alt=is_logged_in]]
+
+## ModioLogout
+
+Logs out the user from mod.io.
+
+[[https://github.com/Turupawn/modioUE4Plugin/blob/master/docs/img/logout.png|alt=logout]]
