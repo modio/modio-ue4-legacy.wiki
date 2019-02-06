@@ -9,7 +9,7 @@ Initializes mod.io SDK on your project to access API functionality. This will se
 | Api key             | FString | Your game unique API key, grab this from the [mod.io](https://mod.io/apikey) website. |
 | Root directory      | Fstring | Optional parameter: You can set the root path where the `.modio` directory will reside relatively to your game folder. The `./modio` directory contains the installed mods as well as all the files the mod.io handles behind the scene. The root path will be the working directory if not explicitly defined. |
 
-[[https://github.com/Turupawn/modioUE4Plugin/blob/master/docs/img/settings.png|alt=settings]]
+[[https://github.com/modio/UE4Plugin/blob/master/docs/img/settings.png|alt=settings]]
 
 # Process
 
@@ -22,4 +22,4 @@ Additionally does the following work behinds the scenes:
 
 This functionality is achieved by polling the [API events](https://docs.mod.io/#events) endpoints. Polling occur every 15s by default so it should take about that amount of time to reflect the changes.
 
-[[https://github.com/Turupawn/modioUE4Plugin/blob/master/docs/img/process.png|alt=process]]
+[[https://github.com/modio/UE4Plugin/blob/master/docs/img/process.png|alt=process]]

@@ -20,7 +20,7 @@ Request a security_code be sent to the email address of the user you wish to aut
 | ---- | ---- | ----------- |
 | email | `FString` | A valid and secure email address your user has access to. |
 
-[[https://github.com/Turupawn/modioUE4Plugin/blob/master/docs/img/email_request.png|alt=email_request]]
+[[https://github.com/modio/UE4Plugin/blob/master/docs/img/email_request.png|alt=email_request]]
 
 ### OnModioEmailRequest callback
 
@@ -30,7 +30,7 @@ Callback triggered once ModioEmailRequest finishes.
 | ---- | ---- | ----------- |
 | response_code | `int32` | mod.io response status. |
 
-[[https://github.com/Turupawn/modioUE4Plugin/blob/master/docs/img/on_email_request.png|alt=on_email_request]]
+[[https://github.com/modio/UE4Plugin/blob/master/docs/img/on_email_request.png|alt=on_email_request]]
 
 ## ModioEmailExchange
 
@@ -42,7 +42,7 @@ API endpoint: [Authentincation](https://docs.mod.io/#authentication)
 | ---- | ---- | ----------- |
 | security_code | `FString` | Unique 5-digit code sent to the email address supplied in the previous request.. |
 
-[[https://github.com/Turupawn/modioUE4Plugin/blob/master/docs/img/email_exchange.png|alt=email_exchange]]
+[[https://github.com/modio/UE4Plugin/blob/master/docs/img/email_exchange.png|alt=email_exchange]]
 
 ### OnModioEmailRequest callback
 
@@ -52,16 +52,16 @@ Callback triggered once ModioEmailExchange finishes.
 | ---- | ---- | ----------- |
 | response_code | `int32` | mod.io response status. |
 
-[[https://github.com/Turupawn/modioUE4Plugin/blob/master/docs/img/on_email_exchange.png|alt=on_email_exchange]]
+[[https://github.com/modio/UE4Plugin/blob/master/docs/img/on_email_exchange.png|alt=on_email_exchange]]
 
 ## ModioIsLoggedIn
 
 Returns true if the user is logged in, otherwise returns false.
 
-[[https://github.com/Turupawn/modioUE4Plugin/blob/master/docs/img/is_logged_in.png|alt=is_logged_in]]
+[[https://github.com/modio/UE4Plugin/blob/master/docs/img/is_logged_in.png|alt=is_logged_in]]
 
 ## ModioLogout
 
 Logs out the user from mod.io.
 
-[[https://github.com/Turupawn/modioUE4Plugin/blob/master/docs/img/logout.png|alt=logout]]
+[[https://github.com/modio/UE4Plugin/blob/master/docs/img/logout.png|alt=logout]]
