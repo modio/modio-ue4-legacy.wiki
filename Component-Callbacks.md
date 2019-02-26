@@ -2,7 +2,7 @@
 
 ## OnModDownload
 
-This function is called every time a mod is downloaded.
+This function is called every time a mod finished downloading.
 
 ### Output
 
