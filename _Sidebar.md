@@ -1,6 +1,7 @@
 # Contents
 * [[Process and initialization]]
 * [[User authentication]]
+* [[Component Callbacks]]
 * [[Downloads]]
 * [[Browsing]]
 * [[Uploads]]
@@ -9,3 +10,4 @@
   * [[Mod]]
   * [[InstalledMod]]
   * [[QueuedModDownload]]
+  * [[FModioResponse]]
