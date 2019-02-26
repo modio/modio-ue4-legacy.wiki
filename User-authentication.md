@@ -14,45 +14,37 @@ API endpoint: [Authentincation](https://docs.mod.io/#authentication)
 
 Request a security_code be sent to the email address of the user you wish to authenticate.
 
-### Parameters
+### Input
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| email | `FString` | A valid and secure email address your user has access to. |
+| Email | `FString` | A valid and secure email address your user has access to. |
+
+### Output
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| Response | `FModioResponse` | [[FModioResponse]] object that contains the mod.io response status. |
 
 [[https://github.com/modio/UE4Plugin/blob/master/docs/img/email_request.png|alt=email_request]]
-
-### OnModioEmailRequest callback
-
-Callback triggered once ModioEmailRequest finishes.
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| response_code | `int32` | mod.io response status. |
-
-[[https://github.com/modio/UE4Plugin/blob/master/docs/img/on_email_request.png|alt=on_email_request]]
 
 ## ModioEmailExchange
 
 API endpoint: [Authentincation](https://docs.mod.io/#authentication)
 
-### Parameters
+### Input
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | security_code | `FString` | Unique 5-digit code sent to the email address supplied in the previous request.. |
 
-[[https://github.com/modio/UE4Plugin/blob/master/docs/img/email_exchange.png|alt=email_exchange]]
-
-### OnModioEmailRequest callback
-
-Callback triggered once ModioEmailExchange finishes.
+### Output
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response_code | `int32` | mod.io response status. |
+| Response | `FModioResponse` | [[FModioResponse]] object that contains the mod.io response status. |
 
-[[https://github.com/modio/UE4Plugin/blob/master/docs/img/on_email_exchange.png|alt=on_email_exchange]]
+[[https://github.com/modio/UE4Plugin/blob/master/docs/img/email_exchange.png|alt=email_exchange]]
 
 ## ModioIsLoggedIn
 
