@@ -7,7 +7,5 @@
 * [[Uploads]]
 * [[Editing]]
 * Schemas
-  * [[Mod]]
-  * [[InstalledMod]]
-  * [[QueuedModDownload]]
   * [[FModioResponse]]
+  * [[FModioError]]
