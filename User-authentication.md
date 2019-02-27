@@ -28,7 +28,7 @@ Request a security_code be sent to the email address of the user you wish to aut
 | ---- | ---- | ----------- |
 | Response | `FModioResponse` | [[FModioResponse]] object that contains the mod.io response status. |
 
-### Example
+### C++ example
 
 ```c++
 UCLASS()
@@ -70,7 +70,7 @@ Exchanges the 5-digit code for an authentication token. The token is handled int
 | ---- | ---- | ----------- |
 | Response | `FModioResponse` | [[FModioResponse]] object that contains the mod.io response status. |
 
-### Example
+### C++ example
 
 ```c++
 UCLASS()
