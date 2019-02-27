@@ -4,7 +4,7 @@ FModioError is part of the [[FModioResponse]] class returned on every callback t
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| Code    | `int32` | Http response code returned by mod.io. See [[Response Codes]] |
+| Code    | `int32` | Http response code returned by mod.io. |
 | Message | `FString` | General error message |
 | Error   | `TArray<FString>` | Error details |
 
