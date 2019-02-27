@@ -2,9 +2,17 @@
 
 ## Blueprint setup
 
+Follow this steps to implement the callback listeners on your blueprint interface.
+
+1. Add the mod.io component to an actor by selecting under the `+ Add Component` button.
+2. Click the respective `+` button under the `Events` section.
+3. The `OnModDownload` or `OnModfileUpload` should now appear on your actor's blueprint.
+
+[[https://github.com/modio/UE4Plugin/blob/master/docs/img/component_callbacks.png|alt=component_callbacks]]
+
 ## C++ implementation
 
-In order to implement your custom callback listeners, first Inherit from `UActorComponent`, then create your custom callback functions and bind and instance to the respective broadcast listeners. Please refer to the following example.
+In order to implement your custom callback listeners, first Inherit from `UActorComponent`, then create your custom callback functions and bind and instance to the respective broadcast listeners. Please refer to the following example:
 
 ### Example
 
