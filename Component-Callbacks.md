@@ -30,8 +30,8 @@ public:
 
 UMyModioListenerManager*  MyModioListenerManager;
 MyModioListenerManager= NewObject<UMyModioListenerManager>();
-UModioComponent::OnModUploadDelegate.AddUObject(MyModioListenerManager, &UMyModioListenerManager::OnModDownload_Handler);
-UModioComponent::OnModUploadDelegate.AddUObject(MyModioListenerManager, &UMyModioListenerManager::OnModfileUpload_Handler);
+UModioComponent::OnModDownloadDelegate.AddUObject(MyModioListenerManager, &UMyModioListenerManager::OnModDownload_Handler);
+UModioComponent::OnModfileUploadDelegate.AddUObject(MyModioListenerManager, &UMyModioListenerManager::OnModfileUpload_Handler);
 ```
 
 # Callback Functions
@@ -49,11 +49,11 @@ This function is called every time a mod finished downloading.
 | Response Code | `int32` | Response code from mod.io backend. |
 | Mod Id        | `int32` | Id of the mod that was just downloaded. |
 
-## OnModUpload
+## OnModfileUpload
 
 This function is called every time a mod finished uploading.
 
-[[https://github.com/modio/UE4Plugin/blob/master/docs/img/on_mod_upload.png|alt=on_mod_upload]]
+[[https://github.com/modio/UE4Plugin/blob/master/docs/img/on_modfile_upload.png|alt=on_mod_upload]]
 
 ### Output
 
