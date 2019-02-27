@@ -14,6 +14,8 @@ API endpoint: [Authentincation](https://docs.mod.io/#authentication)
 
 Request a security_code be sent to the email address of the user you wish to authenticate.
 
+[[https://github.com/modio/UE4Plugin/blob/master/docs/img/email_request.png|alt=email_request]]
+
 ### Input
 
 | Name | Type | Description |
@@ -26,11 +28,35 @@ Request a security_code be sent to the email address of the user you wish to aut
 | ---- | ---- | ----------- |
 | Response | `FModioResponse` | [[FModioResponse]] object that contains the mod.io response status. |
 
-[[https://github.com/modio/UE4Plugin/blob/master/docs/img/email_request.png|alt=email_request]]
+### Example
+
+```c++
+UCLASS()
+class UMyEmailRequestCallbackProxy : public UEmailRequestCallbackProxy
+{
+  GENERATED_BODY()
+
+  void OnEmailRequestDelegate(FModioResponse Response) override
+  {
+    // Your callback code goes here
+  }
+};
+
+[...]
+
+UMyEmailRequestCallbackProxy*  MyEmailRequest;
+MyEmailRequest = NewObject<UMyEmailRequestCallbackProxy>();
+MyEmailRequest->Email = "example@email.com";
+MyEmailRequest->Activate();
+```
 
 ## ModioEmailExchange
 
 API endpoint: [Authentincation](https://docs.mod.io/#authentication)
+
+Exchanges the 5-digit code for an authentication token. The token is handled internally by the SDK.
+
+[[https://github.com/modio/UE4Plugin/blob/master/docs/img/email_exchange.png|alt=email_exchange]]
 
 ### Input
 
@@ -44,7 +70,27 @@ API endpoint: [Authentincation](https://docs.mod.io/#authentication)
 | ---- | ---- | ----------- |
 | Response | `FModioResponse` | [[FModioResponse]] object that contains the mod.io response status. |
 
-[[https://github.com/modio/UE4Plugin/blob/master/docs/img/email_exchange.png|alt=email_exchange]]
+### Example
+
+```c++
+UCLASS()
+class UMyEmailExchangeCallbackProxy : public UEmailExchangeCallbackProxy
+{
+  GENERATED_BODY()
+
+  void OnEmailExchangeDelegate(FModioResponse Response) override
+  {
+    // Your callback code goes here
+  }
+};
+
+[...]
+
+UMyEmailExchangeCallbackProxy*  MyEmailExchange;
+MyEmailExchange= NewObject<UMyEmailExchangeCallbackProxy>();
+MyEmailExchange->SecurityCode = "FG2T5";
+MyEmailExchange->Activate();
+```
 
 ## ModioIsLoggedIn
 
