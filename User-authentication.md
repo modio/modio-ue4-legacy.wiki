@@ -31,23 +31,18 @@ Request a security_code be sent to the email address of the user you wish to aut
 ### C++ example
 
 ```c++
-UCLASS()
-class UMyEmailRequestCallbackProxy : public UEmailRequestCallbackProxy
+// 1. Define your callback function
+void UMyModioManager::OnEmailRequest (FModioResponse Response)
 {
-  GENERATED_BODY()
+  // Your callback code goes here
+}
 
-  void OnEmailRequestDelegate(FModioResponse Response) override
-  {
-    // Your callback code goes here
-  }
-};
+// 2. Instantiate a FEmailRequestDelegate delegate
+FEmailRequestDelegate EmailRequestDelegate;
 
-[...]
-
-UMyEmailRequestCallbackProxy*  MyEmailRequest;
-MyEmailRequest = NewObject<UMyEmailRequestCallbackProxy>();
-MyEmailRequest->Email = "example@email.com";
-MyEmailRequest->Activate();
+// 3. Bind the delegate to your callback function and trigger EmailRequest
+EmailRequestDelegate.EmailRequestDelegate.BindUObject( ModioManager, &UMyModioManager::OnEmailRequest );
+UModioFunctionLibrary::EmailRequest("exaple@email.com", ModioManager->EmailRequestDelegate);
 ```
 
 ## ModioEmailExchange
