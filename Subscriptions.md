@@ -2,7 +2,7 @@
 
 Subscribe the authenticated user to a corresponding mod. This will automatically download the mod locally.
 
-[[https://github.com/modio/UE4Plugin/blob/master/docs/img/subscribe_to_mod.png]]
+[[https://github.com/modio/UE4Plugin/blob/master/docs/subscribe_to_mod.png]]
 
 ### Parameters
 
@@ -30,7 +30,7 @@ See also: [API endpoint](https://docs.mod.io/#subscribe-to-mod), [SDK function](
 
 Unsubscribe the authenticated user from the corresponding mod. This will automatically uninstall the mod locally.
 
-[[https://github.com/modio/UE4Plugin/blob/master/docs/img/unsubscribe_from_mod.png]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/unsubscribe_from_mod.png]]
 
 ### Parameters
 
