@@ -3,6 +3,7 @@
 * [[User authentication]]
 * [[Downloads]]
 * [[Browsing]]
+* [[Subscriptions]]
 * Schemas
   * [[FModioResponse]]
   * [[FModioError]]
