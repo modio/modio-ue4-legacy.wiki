@@ -2,7 +2,7 @@
 
 Subscribe the authenticated user to a corresponding mod. This will automatically download the mod locally.
 
-[[https://github.com/modio/UE4Plugin/blob/master/docs/subscribe_to_mod.png]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/subscribe_to_mod.png]]
 
 ### Parameters
 
