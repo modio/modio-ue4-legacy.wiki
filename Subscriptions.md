@@ -9,7 +9,7 @@ Subscribe the authenticated user to a corresponding mod. This will automatically
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | ModId    | `int32` | Mod's unique identifier. |
-| Delegate | `FModioModDelegate` | [[ModioModDelegate]] containing the [[ModioMod]] the user just subscribed. This is called when the process finished |
+| Delegate | `FModioModDelegate` | [[ModioModDelegate]] containing the [[ModioMod]] the user just subscribed. This is called when the process finished. |
 
 ### C++ example
 
