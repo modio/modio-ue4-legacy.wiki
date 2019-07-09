@@ -31,18 +31,14 @@ Request a security_code be sent to the email address of the user you wish to aut
 ### C++ example
 
 ```c++
-// 1. Define your callback function
-void UMyModioManager::OnEmailRequest (FModioResponse Response)
+Modio->EmailRequest("john.doe@email.com", FModioGenericDelegate::CreateUObject(ModioManager, &UModioManager::OnEmailRequest));
+
+// ...
+
+void UModioManager::OnEmailRequest(FModioResponse Response)
 {
-  // Your callback code goes here
+  // Response.code should be 200 if an security code was sent to the provided email
 }
-
-// 2. Instantiate a FEmailRequestDelegate delegate
-FEmailRequestDelegate EmailRequestDelegate;
-
-// 3. Bind the delegate to your callback function and trigger EmailRequest
-EmailRequestDelegate.EmailRequestDelegate.BindUObject( ModioManager, &UMyModioManager::OnEmailRequest );
-UModioFunctionLibrary::EmailRequest("exaple@email.com", ModioManager->EmailRequestDelegate);
 ```
 
 ## ModioEmailExchange
@@ -68,23 +64,14 @@ Exchanges the 5-digit code for an authentication token. The token is handled int
 ### C++ example
 
 ```c++
-UCLASS()
-class UMyEmailExchangeCallbackProxy : public UEmailExchangeCallbackProxy
+Modio->EmailExchange("VBY5A", FModioGenericDelegate::CreateUObject(ModioManager, &UModioManager::OnEmailExchange));
+
+// ...
+
+void UModioManager::OnEmailExchange(FModioResponse Response)
 {
-  GENERATED_BODY()
-
-  void OnEmailExchangeDelegate(FModioResponse Response) override
-  {
-    // Your callback code goes here
-  }
-};
-
-[...]
-
-UMyEmailExchangeCallbackProxy*  MyEmailExchange;
-MyEmailExchange= NewObject<UMyEmailExchangeCallbackProxy>();
-MyEmailExchange->SecurityCode = "FG2T5";
-MyEmailExchange->Activate();
+  // Response.code should be 200 if you are now authenticated
+}
 ```
 
 ## ModioIsLoggedIn
