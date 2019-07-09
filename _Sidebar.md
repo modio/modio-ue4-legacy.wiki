@@ -4,8 +4,6 @@
 * [[Component Callbacks]]
 * [[Downloads]]
 * [[Browsing]]
-* [[Uploads]]
-* [[Editing]]
 * Schemas
   * [[FModioResponse]]
   * [[FModioError]]
