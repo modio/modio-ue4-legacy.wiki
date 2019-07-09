@@ -4,6 +4,7 @@
 * [[Downloads]]
 * [[Browsing]]
 * [[Subscriptions]]
+* [[Listeners]]
 * Schemas
   * [[FModioResponse]]
   * [[FModioError]]
