@@ -6,9 +6,10 @@
 * [[Listeners]]
 * Schemas
   * [[ModioResponse]]
-  * [[ModioError]]
   * [[ModioAvatar]]
   * [[ModioDownload]]
+  * [[ModioError]]
+  * [[ModioFilehash]]
 * Delegates
   * [[ModioGenericDelegate]]
   * [[ModioModDelegate]]
