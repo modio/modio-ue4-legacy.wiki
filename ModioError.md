@@ -1,6 +1,6 @@
-FModioError is part of the [[FModioResponse]] class returned on every callback that interacts with mod.io. It contains all the information provided by mod.io in case your requests wasn't successful.
+FModioError is part of the [[ModioResponse]] UStruct returned on every callback that interacts with mod.io. It contains all the information provided by mod.io in case your requests wasn't successful.
 
-[[https://github.com/modio/UE4Plugin/blob/master/docs/img/Schemas/ModioError.png|alt=ModioError]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/docs/Structs/ModioError.png|alt=ModioError]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
