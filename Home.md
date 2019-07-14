@@ -201,7 +201,7 @@ void UMyModioManager::OnModUpload(int32 ResponseCode, int32 ModId)
 ## Getting started
 If you are a game developer, first step is to add mod support to your Unreal Engine 4 game. Once mod support is up and running, [create your games profile](https://mod.io/games/add) on mod.io, to get an API key and access to all [functionality mod.io offers](https://apps.mod.io/guides/getting-started). Next, input your `Game ID` and `API Key` under the mod.io `Project Settings` in your UE4 editor.
 
-![Alt text](img/settings.png?raw=true "Title")
+![Alt text](https://raw.githubusercontent.com/modio/UE4Plugin/master/img/settings.png?raw=true "Title")
 
 Once initialized, you are ready to start interacting with either the Blueprint layer or C++. Both have the same funcionality so it's up to you choosing what fits better to your game.
 
@@ -209,7 +209,7 @@ Once initialized, you are ready to start interacting with either the Blueprint l
 
 Interact with mod.io by using the intuitive mod.io functions, callback proxies and structures. Don't forget to connect the `Process` node yo your `Tick` function for the callbacks can take effect.
 
-![Alt text](img/blueprint_process.png?raw=true "Title")
+![Alt text](https://raw.githubusercontent.com/modio/UE4Plugin/master/img/blueprint_process.png?raw=true "Title")
 
 ### C++ layer
 
