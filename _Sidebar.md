@@ -7,6 +7,7 @@
 * Schemas
   * [[ModioResponse]]
   * [[ModioError]]
+  * [[ModioAvatar]]
 * Delegates
   * [[ModioGenericDelegate]]
   * [[ModioModDelegate]]
