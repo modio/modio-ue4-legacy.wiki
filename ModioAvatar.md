@@ -9,4 +9,4 @@ Avatar image contained by the [[ModioUser]] object.
 | Thumb50x50   | `FString` | URL to the small thumbnail image. |
 | Thumb100x100 | `FString` | URL to the medium thumbnail image. |
 
-See also: [API](https://docs.mod.io/#avatar-object), [SDK](https://github.com/modio/SDK/wiki/modio%3A%3AAvatar)
+See also: [API](https://docs.mod.io/#avatar-object), [SDK](https://github.com/modio/SDK/wiki/ModioAvatar)
