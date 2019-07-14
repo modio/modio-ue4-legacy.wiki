@@ -8,6 +8,7 @@
   * [[ModioResponse]]
   * [[ModioError]]
   * [[ModioAvatar]]
+  * [[ModioDownload]]
 * Delegates
   * [[ModioGenericDelegate]]
   * [[ModioModDelegate]]
