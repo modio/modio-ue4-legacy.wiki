@@ -16,6 +16,7 @@
   * [[ModioMedia]]
   * [[ModioMetadataKVP]]
   * [[ModioMod]]
+  * [[ModioModEvent]]
 * Delegates
   * [[ModioGenericDelegate]]
   * [[ModioModDelegate]]
