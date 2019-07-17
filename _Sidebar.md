@@ -19,6 +19,7 @@
   * [[ModioModEvent]]
   * [[ModioModfile]]
   * [[ModioQueuedModDownload]]
+  * [[ModioQueuedModfileUpload]]
 * Delegates
   * [[ModioGenericDelegate]]
   * [[ModioModDelegate]]
