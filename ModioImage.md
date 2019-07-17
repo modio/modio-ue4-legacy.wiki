@@ -1,6 +1,6 @@
 Mod images submitted by modders.
 
-[[https://github.com/modio/UE4Plugin/blob/master/img/docs/Structs/ModioImage.png|alt=ModioError]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/docs/Structs/ModioImage.png]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
