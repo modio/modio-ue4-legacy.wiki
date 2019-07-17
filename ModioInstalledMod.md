@@ -1,6 +1,6 @@
 Mods installed on user's local storage.
 
-[[https://github.com/modio/UE4Plugin/blob/master/img/docs/Structs/ModioInstalledMod.png|alt=ModioError]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/docs/Structs/ModioInstalledMod.png]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
