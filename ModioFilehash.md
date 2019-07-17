@@ -1,6 +1,6 @@
 The filehash help us verifying data integrity of [[ModioModfile]] objects.
 
-[[https://github.com/modio/UE4Plugin/blob/master/img/docs/Structs/ModioFilehash.png|alt=ModioError]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/docs/Structs/ModioFilehash.png]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
