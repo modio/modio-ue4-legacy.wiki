@@ -10,6 +10,7 @@
   * [[ModioDownload]]
   * [[ModioError]]
   * [[ModioFilehash]]
+  * [[ModioImage]]
 * Delegates
   * [[ModioGenericDelegate]]
   * [[ModioModDelegate]]
