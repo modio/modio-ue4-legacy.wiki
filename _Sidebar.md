@@ -22,6 +22,7 @@
   * [[ModioRating]]
   * [[ModioResponse]]
   * [[ModioStats]]
+  * [[ModioTag]]
 * Delegates
   * [[ModioGenericDelegate]]
   * [[ModioModDelegate]]
