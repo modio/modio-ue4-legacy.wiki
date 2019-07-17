@@ -1,6 +1,6 @@
 The FModioResponse class contains the response code, errors and cursor data form mod.io. This object is returned on every callback that interacts with mod.io and you can use it to check if your request was successful and to browse objects properly using the cursor filters.
 
-[[https://github.com/modio/UE4Plugin/blob/master/img/docs/Structs/ModioResponse.png|alt=ModioResponse]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/docs/Structs/ModioResponse.png]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
