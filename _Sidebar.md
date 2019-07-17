@@ -5,7 +5,6 @@
 * [[Subscriptions]]
 * [[Listeners]]
 * Schemas
-  * [[ModioResponse]]
   * [[ModioAvatar]]
   * [[ModioDownload]]
   * [[ModioError]]
@@ -21,6 +20,8 @@
   * [[ModioQueuedModDownload]]
   * [[ModioQueuedModfileUpload]]
   * [[ModioRating]]
+  * [[ModioResponse]]
+  * [[ModioStats]]
 * Delegates
   * [[ModioGenericDelegate]]
   * [[ModioModDelegate]]
