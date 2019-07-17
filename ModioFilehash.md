@@ -6,4 +6,4 @@ The filehash help us verifying data integrity of [[ModioModfile]] objects.
 | ---- | ---- | ----------- |
 | Md5 | `FString` | MD5 filehash of the parent file. |
 
-See also: [API](https://github.com/modio/SDK/wiki/ModioFilehash), [SDK](https://docs.mod.io/#filehash-object)
+See also: [API](https://docs.mod.io/#filehash-object), [SDK](https://github.com/modio/SDK/wiki/ModioFilehash)
