@@ -8,4 +8,4 @@ Mod images, videos and 3d models.
 
 [[https://github.com/modio/UE4Plugin/blob/master/img/docs/Structs/ModioMedia.png]]
 
-See also: [API](https://docs.mod.io/#media-object), [SDK](https://github.com/modio/SDK/wiki/ModioMedia)
+See also: [API](https://docs.mod.io/#mod-media-object), [SDK](https://github.com/modio/SDK/wiki/ModioMedia)
