@@ -20,6 +20,7 @@
   * [[ModioModfile]]
   * [[ModioQueuedModDownload]]
   * [[ModioQueuedModfileUpload]]
+  * [[ModioRating]]
 * Delegates
   * [[ModioGenericDelegate]]
   * [[ModioModDelegate]]
