@@ -13,6 +13,7 @@
   * [[ModioImage]]
   * [[ModioInstalledMod]]
   * [[ModioLogo]]
+  * [[ModioMedia]]
 * Delegates
   * [[ModioGenericDelegate]]
   * [[ModioModDelegate]]
