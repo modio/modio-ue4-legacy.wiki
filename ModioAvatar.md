@@ -1,6 +1,6 @@
 Avatar image contained by the [[ModioUser]] object.
 
-[[https://github.com/modio/UE4Plugin/blob/master/img/docs/Structs/ModioAvatar.png|alt=ModioError]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/docs/Structs/ModioAvatar.png]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
