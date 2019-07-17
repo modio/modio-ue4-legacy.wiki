@@ -1,6 +1,6 @@
 Download url contained by the [[ModioModfile]] object.
 
-[[https://github.com/modio/UE4Plugin/blob/master/img/docs/Structs/ModioDownload.png|alt=ModioError]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/docs/Structs/ModioDownload.png]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
