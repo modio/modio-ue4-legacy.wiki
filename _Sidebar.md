@@ -11,6 +11,7 @@
   * [[ModioError]]
   * [[ModioFilehash]]
   * [[ModioImage]]
+  * [[ModioInstalledMod]]
 * Delegates
   * [[ModioGenericDelegate]]
   * [[ModioModDelegate]]
