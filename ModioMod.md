@@ -23,8 +23,8 @@ Mod profile submitted by mod.io users.
 | modfile              | `FModioModfile` | [[ModioModfile]] object containing file data |
 | media                | `FModioMedia` | [[ModioMedia]] object containing media data |
 | stats                | `FModioStats` | [[ModioStats]] object containing stats data. |
-| tags                 | `TArray<FModioTag>` | [[FModioTag]] vector containing tags data |
-| metadata_kvps        | `TArray<FModioMetadataKVP>` | [[FModioMetadataKVP]] vector containing metadata key value pairs |
+| tags                 | `TArray<FModioTag>` | [[ModioTag]] vector containing tags data |
+| metadata_kvps        | `TArray<FModioMetadataKVP>` | [[ModioMetadataKVP]] vector containing metadata key value pairs |
 
 [[https://github.com/modio/UE4Plugin/blob/master/img/docs/Structs/ModioMod.png]]
 
