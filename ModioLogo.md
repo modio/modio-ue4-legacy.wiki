@@ -8,6 +8,6 @@ Game or mod logo image.
 | Thumb640x360  | `FString` | URL to the medium logo thumbnail. |
 | Thumb1280x720 | `FString` | URL to the large logo thumbnail. |
 
-[[https://github.com/modio/UE4Plugin/blob/master/img/docs/Structs/ModioLogo.png]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/Structs/ModioLogo.png]]
 
 See also: [API](https://docs.mod.io/#logo-object), [SDK](https://github.com/modio/SDK/wiki/ModioLogo)

@@ -15,6 +15,6 @@ Mod statistics data.
 | RatingsWeightedAggregate  | `int32` | Overall rating of this item. |
 | RatingsDisplayText        | `FString` | Textual representation of the rating. |
 
-[[https://github.com/modio/UE4Plugin/blob/master/img/docs/Structs/ModioStats.png]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/Structs/ModioStats.png]]
 
 See also: [API](https://docs.mod.io/#stats-object), [SDK](https://github.com/modio/SDK/wiki/ModioStats)

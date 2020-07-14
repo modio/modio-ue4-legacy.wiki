@@ -17,6 +17,6 @@ Files attached to mod profiles.
 | Filehash       | `FMoioFilehash` | [[ModioFilehash]] object |
 | Download       | `FMoioDownload` | [[ModioDownload]] object |
 
-[[https://github.com/modio/UE4Plugin/blob/master/img/docs/Structs/ModioModfile.png]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/Structs/ModioModfile.png]]
 
 See also: [API](https://docs.mod.io/#modfile-object), [SDK](https://github.com/modio/SDK/wiki/ModioModfile)

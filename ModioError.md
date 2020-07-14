@@ -6,6 +6,6 @@ FModioError is part of the [[ModioResponse]] UStruct returned on every callback 
 | Message | `FString` | General error message |
 | Error   | `TArray<FString>` | Error details |
 
-[[https://github.com/modio/UE4Plugin/blob/master/img/docs/Structs/ModioError.png]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/Structs/ModioError.png]]
 
 See also: [API](https://docs.mod.io/#errors), [SDK](https://github.com/modio/SDK/wiki/ModioError)

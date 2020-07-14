@@ -5,6 +5,6 @@ Mod metadata key value pair.
 | Metakey   | `FString` | The key of the key-value pair. |
 | Metavalue | `FString` | The value of the key-value pair. |
 
-[[https://github.com/modio/UE4Plugin/blob/master/img/docs/Structs/ModioMetadataKVP.png]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/Structs/ModioMetadataKVP.png]]
 
 See also: [API](https://docs.mod.io/#metadata-kvp-object), [SDK](https://github.com/modio/SDK/wiki/ModioMetadataKVP)

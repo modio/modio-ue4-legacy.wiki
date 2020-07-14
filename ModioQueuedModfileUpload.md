@@ -8,6 +8,6 @@ Modfile queued to be uploaded to mod.io.
 | TotalSize       | `int32` | Total number of bytes. |
 | Path            | `FString` | Mod's local path. |
 
-[[https://github.com/modio/UE4Plugin/blob/master/img/docs/Structs/ModioQueuedModfileUpload.png]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/Structs/ModioQueuedModfileUpload.png]]
 
 See also: [SDK](https://github.com/modio/SDK/wiki/ModioQueuedModfileUpload)

@@ -7,6 +7,6 @@ Mod queued to be installed on user's local storage.
 | path             | `FString` | Local path where the mod will be installed. |
 | mod              | `ModioMod` | [[ModioMod]] object. |
 
-[[https://github.com/modio/UE4Plugin/blob/master/img/docs/Structs/ModioQueuedModDownload.png]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/Structs/ModioQueuedModDownload.png]]
 
 See also: [SDK](https://github.com/modio/SDK/wiki/ModioQueuedModDownload)

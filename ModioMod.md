@@ -26,6 +26,6 @@ Mod profile submitted by mod.io users.
 | tags                 | `TArray<FModioTag>` | [[ModioTag]] vector containing tags data |
 | metadata_kvps        | `TArray<FModioMetadataKVP>` | [[ModioMetadataKVP]] vector containing metadata key value pairs |
 
-[[https://github.com/modio/UE4Plugin/blob/master/img/docs/Structs/ModioMod.png]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/Structs/ModioMod.png]]
 
 See also: [API](https://docs.mod.io/#mod-object), [SDK](https://github.com/modio/SDK/wiki/ModioMod)

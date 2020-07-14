@@ -11,6 +11,6 @@ mod.io user.
 | ProfileUrl | `FString` | URL to the user's mod.io profile page |
 | Avatar     | `FModioAvatar` | [[ModioAvatar]] object |
 
-[[https://github.com/modio/UE4Plugin/blob/master/img/docs/Structs/ModioModTag.png]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/Structs/ModioModTag.png]]
 
 See also: [API](https://docs.mod.io/#user-object), [SDK](https://github.com/modio/SDK/wiki/ModioUser)

@@ -9,6 +9,6 @@ Event triggered when a mod changes.
 | EventType | `int32` | [[Event type]] value |
 | DateAdded | `int32` | Unix timestamp of when the event occurred |
 
-[[https://github.com/modio/UE4Plugin/blob/master/img/docs/Structs/ModioModEvent.png]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/Structs/ModioModEvent.png]]
 
 See also: [API](https://docs.mod.io/#event-object), [SDK](https://github.com/modio/SDK/wiki/ModioModEvent)
