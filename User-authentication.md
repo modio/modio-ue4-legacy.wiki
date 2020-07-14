@@ -14,7 +14,7 @@ API endpoint: [Authentincation](https://docs.mod.io/#authentication)
 
 Request a security_code be sent to the email address of the user you wish to authenticate.
 
-[[https://github.com/modio/UE4Plugin/blob/master/docs/img/email_request.png|alt=email_request]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/Wiki/email_request.png|alt=email_request]]
 
 ### Input
 
@@ -47,7 +47,7 @@ API endpoint: [Authentincation](https://docs.mod.io/#authentication)
 
 Exchanges the 5-digit code for an authentication token. The token is handled internally by the SDK.
 
-[[https://github.com/modio/UE4Plugin/blob/master/docs/img/email_exchange.png|alt=email_exchange]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/Wiki/email_exchange.png|alt=email_exchange]]
 
 ### Input
 
@@ -78,10 +78,10 @@ void UModioManager::OnEmailExchange(FModioResponse Response)
 
 Returns true if the user is logged in, otherwise returns false.
 
-[[https://github.com/modio/UE4Plugin/blob/master/docs/img/is_logged_in.png|alt=is_logged_in]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/Wiki/is_logged_in.png|alt=is_logged_in]]
 
 ## ModioLogout
 
 Logs out the user from mod.io.
 
-[[https://github.com/modio/UE4Plugin/blob/master/docs/img/logout.png|alt=logout]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/Wiki/logout.png|alt=logout]]

@@ -14,7 +14,7 @@ Browse mods on mod.io.
 | limit       | `int32` | Number of results limit. |
 | offset      | `int32` | Number of results skipped. |
 
-[[https://github.com/modio/UE4Plugin/blob/master/docs/img/get_all_mods.png|alt=get_all_mods]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/Wiki/get_all_mods.png|alt=get_all_mods]]
 
 ### OnModioEmailRequest callback
 
@@ -25,4 +25,4 @@ Callback triggered once ModioEmailRequest finishes.
 | response_code | `int32` | mod.io response status. |
 | mods          | `TArray<FModioMod>` | Mod object array containing the returned mods. |
 
-[[https://github.com/modio/UE4Plugin/blob/master/docs/img/on_get_all_mods.png|alt=on_get_all_mods]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/Wiki/on_get_all_mods.png|alt=on_get_all_mods]]
