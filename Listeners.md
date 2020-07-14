@@ -2,7 +2,7 @@
 
 Registers a function to be called every time a mod finished downloading.
 
-[[https://github.com/modio/UE4Plugin/blob/master/img/Wiki/set_mod_download_listener.png]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/Readme/DownloadListener.png]]
 
 ### Parameters
 
@@ -31,7 +31,7 @@ See also: [SDK function](https://github.com/modio/SDK/wiki/Downloads#setdownload
 
 Registers a function to be called every time a modfile upload finishes.
 
-[[https://github.com/modio/UE4Plugin/blob/master/img/Wiki/set_mod_upload_listener.png]]
+[[https://github.com/modio/UE4Plugin/blob/master/img/Readme/UploadListener.png]]
 
 ### Parameters
 
